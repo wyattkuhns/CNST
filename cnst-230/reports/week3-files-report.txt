@@ -1,0 +1,69 @@
+]633;E;echo "Linux Essentials Week 3 Files Report";b89b40fe-9a93-4814-8781-024bd66eaefe]633;CLinux Essentials Week 3 Files Report
+User: codespace
+Current directory: /workspaces/cnst/cnst-230
+
+Directory tree:
+.
+./samples
+./samples/beta.txt
+./samples/gamma.log
+./samples/notes-link
+./samples/report2.txt
+./samples/data.csv
+./samples/report1.txt
+./samples/.hidden-config
+./samples/alpha.txt
+./samples/fake-binary.bin
+./logs
+./logs/app.log
+./logs/error.log
+./evidence
+./archive
+./notes
+./notes/filesystem-notes.txt
+./notes/vi-practice.txt
+./reports
+./reports/week3-files-report.txt
+
+Sample long listing:
+total 12
+drwxrwxrwx+ 2 codespace codespace 4096 Sep  2 00:19 .
+drwxrwxrwx+ 8 codespace codespace 4096 Sep  1 23:58 ..
+-rw-rw-rw-  1 codespace codespace    0 Sep  2 00:19 .hidden-config
+-rw-rw-rw-  1 codespace codespace    0 Sep  2 00:19 alpha.txt
+-rw-rw-rw-  1 codespace codespace    0 Sep  2 00:19 beta.txt
+-rw-rw-rw-  1 codespace codespace    0 Sep  2 00:19 data.csv
+-rw-rw-rw-  1 codespace codespace   20 Sep  2 00:19 fake-binary.bin
+-rw-rw-rw-  1 codespace codespace    0 Sep  2 00:19 gamma.log
+lrwxrwxrwx  1 codespace codespace   29 Sep  2 00:19 notes-link -> ../notes/filesystem-notes.txt
+-rw-rw-rw-  1 codespace codespace    0 Sep  2 00:19 report1.txt
+-rw-rw-rw-  1 codespace codespace    0 Sep  2 00:19 report2.txt
+
+Sample listing sorted by size:
+total 4.0K
+lrwxrwxrwx 1 codespace codespace 29 Sep  2 00:19 notes-link -> ../notes/filesystem-notes.txt
+-rw-rw-rw- 1 codespace codespace 20 Sep  2 00:19 fake-binary.bin
+-rw-rw-rw- 1 codespace codespace  0 Sep  2 00:19 alpha.txt
+-rw-rw-rw- 1 codespace codespace  0 Sep  2 00:19 beta.txt
+-rw-rw-rw- 1 codespace codespace  0 Sep  2 00:19 data.csv
+-rw-rw-rw- 1 codespace codespace  0 Sep  2 00:19 gamma.log
+-rw-rw-rw- 1 codespace codespace  0 Sep  2 00:19 report1.txt
+-rw-rw-rw- 1 codespace codespace  0 Sep  2 00:19 report2.txt
+
+File types:
+notes/filesystem-notes.txt: ASCII text
+samples/alpha.txt:          empty
+samples/beta.txt:           empty
+samples/data.csv:           empty
+samples/fake-binary.bin:    ELF, unknown class 102
+samples/gamma.log:          empty
+samples/notes-link:         symbolic link to ../notes/filesystem-notes.txt
+samples/report1.txt:        empty
+samples/report2.txt:        empty
+samples/.hidden-config:     empty
+
+grep results for path:
+1:Linux paths start at the root directory /.
+2:An absolute path begins with /.
+3:A relative path begins from the current directory.
+7:Error messages often include a path or filename.

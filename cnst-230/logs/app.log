@@ -1,0 +1,4 @@
+INFO application started
+WARN config file missing
+ERROR could not open path /tmp/demo
+INFO application stopped

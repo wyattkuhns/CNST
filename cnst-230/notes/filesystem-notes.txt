@@ -1,0 +1,7 @@
+Linux paths start at the root directory /.
+An absolute path begins with /.
+A relative path begins from the current directory.
+The . shortcut means the current directory.
+The .. shortcut means the parent directory.
+Tab completion helps prevent typing mistakes.
+Error messages often include a path or filename.

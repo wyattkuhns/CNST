@@ -1,0 +1,52 @@
+Linux Essentials Week 4 Evidence Report
+User: codespace
+Current directory: /workspaces/CNST/week4-admin
+
+Lab tree:
+.
+./source
+./source/.hidden-config
+./source/messages.log
+./source/users.csv
+./source/app.conf
+./source/empty-file.txt
+./work
+./work/hello.sh
+./work/umask-dir
+./work/app-renamed.conf
+./work/private.txt
+./work/umask-file.txt
+./work/private-dir
+./logs
+./reports
+./reports/stdout.txt
+./reports/stderr.txt
+./reports/errors.txt
+./reports/week4-evidence.txt
+./reports/broken-symlink-error.txt
+./backup
+./backup/source-copy
+./scratch
+./scratch/shared
+./links
+./links/hardlink.txt
+./links/symlink.txt
+
+Links:
+total 4
+1441930 -rw-rw-rw- 1 codespace codespace 37 Dec 12 09:34 hardlink.txt
+1441931 lrwxrwxrwx 1 codespace codespace 20 Dec 12 09:34 symlink.txt -> ../work/original.txt
+
+Permissions:
+drwxrwxrwt+ 2 codespace codespace 4096 Dec 12 09:34 scratch/shared
+drwx------+ 2 codespace codespace 4096 Dec 12 09:34 work/private-dir
+-rw-r-----  1 codespace codespace   14 Dec 12 09:34 work/private.txt
+
+Errors and warnings:
+2026-09-14 08:10 ERROR backup failed
+2026-09-14 08:30 ERROR network timeout
+2026-09-14 08:05 WARN disk space check needed
+
+Command locations:
+cd is a shell builtin
+/usr/bin/grep

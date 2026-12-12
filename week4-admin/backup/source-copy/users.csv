@@ -1,0 +1,5 @@
+name,role,uid
+root,admin,0
+student,user,1000
+guest,user,1001
+backup,service,150

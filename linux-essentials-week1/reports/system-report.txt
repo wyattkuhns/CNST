@@ -1,0 +1,9 @@
+Linux Essentials Week 1 System Report
+User: codespace
+Home: /home/codespace
+Date: Sat Dec 12 09:33:14 UTC 2026
+Kernel: Linux 6.8.0-1070-azure
+Architecture: x86_64
+Distribution:
+NAME="Ubuntu"
+VERSION="24.04.5 LTS (Noble Numbat)"

@@ -1,0 +1,41 @@
+=== HOST ===
+codespaces-79ebe8
+Linux 6.8.0-1070-azure
+
+=== INTERFACES ===
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             10.0.1.78/16 metric 100 fe80::20d:3aff:fe12:d1eb/64 
+docker0          DOWN           172.17.0.1/16 
+
+=== ROUTES ===
+default via 10.0.0.1 dev eth0 proto dhcp src 10.0.1.78 metric 100 
+10.0.0.0/16 dev eth0 proto kernel scope link src 10.0.1.78 metric 100 
+10.0.0.1 dev eth0 proto dhcp scope link src 10.0.1.78 metric 100 
+168.63.129.16 via 10.0.0.1 dev eth0 proto dhcp src 10.0.1.78 metric 100 
+169.254.169.254 via 10.0.0.1 dev eth0 proto dhcp src 10.0.1.78 metric 100 
+
+=== ROUTE LOOKUP ===
+1.1.1.1 via 10.0.0.1 dev eth0 src 10.0.1.78 uid 1000 
+    cache 
+
+=== RESOLVER ===
+hosts:          files dns
+nameserver 127.0.0.53
+nameserver 168.63.129.16
+
+=== DNS ===
+140.82.114.4    STREAM github.com
+140.82.114.4    DGRAM  
+
+=== LISTENING TCP ===
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      4096       127.0.0.1:12563      0.0.0.0:*          
+LISTEN 0      512        127.0.0.1:16636      0.0.0.0:*          
+LISTEN 0      512        127.0.0.1:16634      0.0.0.0:*          
+LISTEN 0      512        127.0.0.1:16635      0.0.0.0:*          
+LISTEN 0      4096       127.0.0.1:13005      0.0.0.0:*          
+LISTEN 0      4096       127.0.0.1:42335      0.0.0.0:*          
+LISTEN 0      128          0.0.0.0:2000       0.0.0.0:*          
+
+=== HTTPS TEST ===
+HTTP/2 200 

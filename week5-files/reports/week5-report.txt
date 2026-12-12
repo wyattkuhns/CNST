@@ -1,0 +1,49 @@
+Linux Essentials Week 5 Report
+User: codespace
+Host: codespaces-79ebe8
+Working directory: /workspaces/CNST/week5-files
+
+Archive directory:
+total 32K
+-rw-rw-rw- 1 codespace codespace   31 Dec 12 09:34 report2.txt
+-rw-rw-rw- 1 codespace codespace  20K Dec 12 09:34 week5-working.tar
+-rw-rw-rw- 1 codespace codespace  502 Dec 12 09:34 week5-working.tar.gz
+-rw-rw-rw- 1 codespace codespace 2.6K Dec 12 09:34 week5-working.zip
+
+Tar archive contents:
+inbox/
+inbox/gamma.log
+inbox/alpha.txt
+inbox/beta.txt
+inbox/report1.txt
+inbox/README.md
+inbox/report2.txt
+inbox/.hidden-note
+inbox/delta.log
+working/
+working/alpha-for-gzip.txt
+working/alpha.txt
+working/beta.txt
+working/README.md
+working/report-renamed.txt
+
+Compressed tar archive contents:
+inbox/
+inbox/gamma.log
+inbox/alpha.txt
+inbox/beta.txt
+inbox/report1.txt
+inbox/README.md
+inbox/report2.txt
+inbox/.hidden-note
+inbox/delta.log
+working/
+working/alpha-for-gzip.txt
+working/alpha.txt
+working/beta.txt
+working/README.md
+working/report-renamed.txt
+
+Package tools:
+/usr/bin/apt
+/usr/bin/dpkg-query

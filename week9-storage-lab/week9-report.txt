@@ -1,0 +1,15 @@
+=== SYSTEM ===
+Linux 6.8.0-1070-azure
+
+=== LAB DIRECTORY MOUNT ===
+TARGET SOURCE  FSTYPE  OPTIONS
+/      overlay overlay rw,relatime,lowerdir=/var/lib/docker/overlay2/l/Q2JUBRILWE4ET52FXLQHATZUYT:/var/lib/docker/overla
+
+=== FILESYSTEM IMAGE ===
+/home/codespace/week9-storage-lab/week9.ext4: LABEL="WEEK9LAB" UUID="a940ebb7-bce6-4f77-80f6-46a68195c1a6" BLOCK_SIZE="4096" TYPE="ext4"
+
+=== IMAGE CONTENTS ===
+     12   40755 (2)      0      0    4096 12-Dec-2026 09:36 .
+      2   40755 (2)      0      0    4096 12-Dec-2026 09:36 ..
+     13  100664 (1)      0      0      43 12-Dec-2026 09:36 note.txt
+
